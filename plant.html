@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>plant page</title>
+</head>
+<style>
+    #plantbody{
+        background:#a9c688 ;
+    }
+    h1{
+        text-align: center;
+        color:silver;
+    }
+    #search{
+        display:flex;
+        margin:auto;
+        width:20%;
+        padding:9px;
+        border-radius:20px;
+        border:1px solid green;
+        text-align: center;
+    }
+    .searchbar{
+       margin-top:25px;
+        padding:10px;
+    }
+    .searchbar,h1{
+        color: #2E7D32;
+    }
+    .container{
+        display: flex;
+       justify-content: center; 
+       gap: 30px;
+       flex-wrap: wrap;
+       margin-top: 40px;
+       
+    }
+    .box{
+        width:250px;
+        background-color: white;
+        text-align: center;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow:5px 5px 10px gray;
+        
+    }
+    .box img{
+       width:100%;
+       height:200px;
+    }
+    button{
+        background-color:green;
+        border:none;
+        padding:10px 20px;
+        border-radius:20px;
+        cursor: pointer;
+        box-shadow:5px 5px 10px gray;
+    }
+    button:hover{
+        color:white;
+    }
+    p{
+        font-weight: bold;
+    }
+
+
+
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+#navbar{
+    background-color:#2E7D32;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position: sticky;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+#navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+#navbar ul li{
+    margin-left:25px;
+}
+
+#navbar ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    padding:8px 12px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+#navbar ul li a:hover{
+    background-color:white;
+    color:#2E7D32;
+}
+
+</style>
+<body id="plantbody">
+
+     <nav id="navbar">
+    <div class="logo">
+        🌿 Plant Nursery
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="plant.html">Plants</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+     
+     
+    <div class="searchbar">
+         <h1>🌿 Indoor Plants Store</h1>
+     <input type="text" placeholder="search" id="search">
+    </div>
+     
+    <div class="container">
+       <div class="box">
+        <img src="images/image.jpeg" alt="">
+        <h2>Fiddle Leaf</h2>
+        <p>600</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/image2.jpeg" alt="">
+        <h2>Aglaonema</h2>
+        <p>499</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/image3.jpeg" alt="">
+        <h2>ZZ plant</h2>
+        <p>250</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/image4.jpeg" alt="">
+        <h2>Peace Lily</h2>
+        <p>299</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/jade plant.jpg" alt="">
+        <h2>Jade plant</h2>
+        <p>299</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/Echeveria plant.webp" alt="">
+        <h2>Echeveria</h2>
+        <p>399</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/zebra haworthia.jpg" alt="">
+        <h2>Aloe Vera</h2>
+        <p>335</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/pand plant.webp" alt="">
+        <h2>Panda Plant</h2>
+        <p>269</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/cyclamen plant1.avif" alt="">
+        <h2>Pink Geraninum Bonsai</h2>
+        <p>300</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/bromeliad.jpg" alt="">
+        <h2>Scarlet Star</h2>
+        <p>450</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/bougainvillea.webp" alt="">
+        <h2>Bougainvilea</h2>
+        <p>620</p>
+        <button>Buy Now</button>
+       </div> 
+
+       <div class="box">
+        <img src="images/kalanchoe.webp" alt="">
+        <h2>Kalanchoe</h2>
+        <p>550</p>
+        <button>Buy Now</button>
+       </div> 
+
+    </div>
+</body>
+</html>

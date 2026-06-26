@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  
+  #indexbody{
+    height:100vh;
+    background:url("images/image1.jpeg");
+    cursor: pointer;
+  }
+  ul{
+    display: flex;
+    justify-content: end;
+    gap:5px;
+    list-style:none;
+  }
+  li{
+    font-weight: bold;
+    font-size:20px;
+    margin:30px;
+  }
+  li a{
+    text-decoration:none;
+    color:white;
+    font-size: 20px;
+    transition:0.3s;
+  }
+  
+ 
+ h1{
+  margin-top:10%;
+  text-align:center;
+  font-size:50px;
+ }
+ p{
+  margin-top:5%;
+  text-align: center;
+  font-size:25px;
+  font-weight: bold;
+  color: white;
+  
+ }
+
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+#navbar{
+    background-color:#2E7D32;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+#navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+#navbar ul li{
+    margin-left:25px;
+}
+
+#navbar ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    padding:8px 12px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+#navbar ul li a:hover{
+    background-color:white;
+    color:#2E7D32;
+}
+
+
+
+ 
+ 
+</style>
+<body id="indexbody">
+  <nav id="navbar">
+    <div class="logo">
+        🌿 Plant Nursery
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="plant.html">Plants</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+  <div class="heropage">
+    <h1>WelCome to Plant Nursery</h1>
+    <p>Discover a beautiful collection of indoor and outdoor plants.
+        We provide healthy plants to make your home <br> and garden greener.
+        Grow with nature and create a fresh, peaceful environment.</p>
+  </div>
+
+</body>
+</html>
